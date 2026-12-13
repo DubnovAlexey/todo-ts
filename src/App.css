@@ -48,14 +48,14 @@ textarea:focus{
 }
 
 .btn.new{
-  background-color: #dd567e;
-  border: 2px solid #c93964;
+  background-color: #c4385f; /* было #dd567e — белый текст 3.7, стало 5.2 */
+  border: 2px solid #ac254d;
   margin-bottom: 10px;
 }
 
 .btn.new:hover{
-  background-color: #c93964;
-  border: 2px solid #ac254d;
+  background-color: #ac254d;
+  border: 2px solid #8f1d3f;
 }
 
 .btn.success{
@@ -114,13 +114,15 @@ textarea:focus{
 
 .btn.filter {
   margin: 0;
-  background-color: #6d79cd;
+  background-color: #5a66bd; /* было #6d79cd — белый текст 4.0, стало 5.2 */
   border: 2px solid #4f5bb0;
 }
 
+/* Выбранный фильтр заметно темнее и с белой чертой снизу — видно, какой включён */
 .btn.filter.active {
-  background-color: #4f5bb0;
-  border-color: #3a4590;
+  background-color: #2f3a8a;
+  border-color: #1f2766;
+  box-shadow: inset 0 -3px 0 #ffffff;
 }
 
 .counter {
@@ -158,13 +160,13 @@ textarea:focus{
   width: 100%;
   margin-top: 18px;
   text-align: center;
-  color: #c93964;
+  color: #a82b51; /* было #c93964 — на жёлтом фоне 3.7, стало 5.0 */
   font-weight: 600;
   text-decoration: none;
 }
 
 .source-link:hover,
 .source-link:focus-visible {
-  color: #ac254d;
+  color: #8f1d3f;
   text-decoration: underline;
 }

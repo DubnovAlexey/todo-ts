@@ -63,7 +63,7 @@ const App = () => {
 
   // Возвращаем JSX — интерфейс для пользователя
   return (
-    <div className="field">
+    <main className="field">
       <h1 className="title">To-do list</h1>
 
       {/* Кнопка добавления новой задачи */}
@@ -117,7 +117,7 @@ const App = () => {
         target="_blank"
         rel="noopener noreferrer"
       >Source code on GitHub</a>
-    </div>
+    </main>
   );
 };
 
